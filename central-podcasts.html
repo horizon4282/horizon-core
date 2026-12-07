@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nossos Programas | Rádio Luz e Louvor</title>
+<meta name="description" content="Conheça os programas da Rádio Luz e Louvor: Mensagem de Esperança, Palavra que Ilumina, Oremos Juntos, Nota Suave, Entre Nós e Terço Bizantino.">
+<link rel="icon" href="https://songs.horizon4282.com.br/file/horizon4282/images/icon-radio-app-1.png">
+<style>
+:root{--navy:#102d43;--blue:#1f5067;--green:#315f50;--gold:#c7a36a;--cream:#fcf9f1;--muted:#61737a;--line:#e3e8e5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--navy);font-family:Arial,Helvetica,sans-serif}a{color:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.top{background:#0c293b;color:#fff}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}.top img{width:185px;max-width:52vw;display: none;}.top a{text-decoration:none}.top .home{font-size:13px;border:1px solid #ffffff55;border-radius:30px;padding:10px 16px}
+.hero{overflow:hidden;position:relative;background:radial-gradient(circle at 78% 38%,#b9d5cc66 0,transparent 37%),linear-gradient(125deg,#102d43 5%,#1b5365 70%,#426e6d);color:#fff;padding:100px 0 110px}.hero:after{content:"";position:absolute;width:500px;height:500px;border:1px solid #ffffff22;border-radius:50%;right:-100px;top:-190px;box-shadow:0 0 0 65px #ffffff08,0 0 0 140px #ffffff08}.hero .wrap{position:relative;z-index:1}.eyebrow{font-size:12px;letter-spacing:3px;color:#e8d4aa;text-transform:uppercase;font-weight:bold}.hero h1{font:normal clamp(52px,7.6vw,92px)/1.04 Georgia,serif;letter-spacing:-2px;margin:20px 0}.hero-title{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.hero-title img{width:300px;height:auto;object-fit:contain;filter:drop-shadow(0 5px 12px #0003)}.hero h1 em{font-style:normal;color:#e6c88e}.hero p{font-size:19px;line-height:1.75;max-width:660px;color:#e2edf0}.hero-rule{width:85px;height:3px;background:var(--gold);margin-top:30px;border-radius:4px}
+.intro{text-align:center;padding:76px 0 30px}.kicker{font-size:12px;font-weight:bold;letter-spacing:3px;text-transform:uppercase;color:#9d7a46}.intro h2,.access h2{font:normal clamp(35px,5vw,49px) Georgia,serif;margin:12px 0 14px}.intro p,.access p{line-height:1.8;color:var(--muted);max-width:650px;margin:0 auto}
+.programs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding:26px 0 100px}.program{position:relative;display:flex;flex-direction:column;overflow:hidden;background:white;border:1px solid var(--line);border-radius:22px;box-shadow:0 9px 35px #102d4310;transition:transform .2s,box-shadow .2s}.program:hover{transform:translateY(-5px);box-shadow:0 18px 45px #102d431b}.art{height:205px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(130deg,var(--a),var(--b))}.art:before{content:"";position:absolute;width:245px;height:245px;border:1px solid #ffffff66;border-radius:50%;top:-105px;right:-65px;box-shadow:0 0 0 30px #ffffff10,0 0 0 68px #ffffff0b}.art:after{content:"";position:absolute;width:270px;height:90px;bottom:-62px;left:-30px;border-radius:50%;background:#ffffff22;transform:rotate(-15deg)}.art svg{width:83px;height:83px;stroke:#fff;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 4px 15px #0002)}.program-body{padding:28px 28px 30px;display:flex;flex:1;flex-direction:column}.program-type{font-size:10px;font-weight:bold;text-transform:uppercase;letter-spacing:2px;color:#9c7944}.program h3{font:normal 30px/1.15 Georgia,serif;margin:13px 0;color:var(--navy)}.program p{color:var(--muted);font-size:14px;line-height:1.8;margin:0 0 24px;flex:1}.program .host{font-size:12px;color:#58707a;margin:0 0 22px}.program .host strong{color:#23475a}.program .action{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:var(--navy);color:#fff;text-decoration:none;padding:13px 19px;border-radius:40px;font-size:13px;font-weight:bold}.program .action:hover{background:#2c6273}.program-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:auto}.program .youtube-action{background:#bd2929}.program .youtube-action:hover{background:#982020}.program .pending{font-size:12px;color:#859199;border:1px solid var(--line);border-radius:40px;padding:12px 16px;align-self:flex-start}
+.access{background:#eaf0eb;text-align:center;padding:65px 20px 75px}.access-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}.access-links a{display:inline-block;background:var(--navy);color:white;text-decoration:none;border-radius:30px;padding:13px 20px;font-size:13px;font-weight:bold}.access-links a.secondary{background:transparent;color:var(--navy);border:1px solid #aebfbb}.access-links a:hover{opacity:.85}footer{text-align:center;background:#102d43;color:#b9cbd0;padding:34px 20px;font-size:12px;line-height:2}footer strong{display:block;color:#fff;font:normal 23px Georgia,serif;margin-bottom:7px}
+@media(max-width:900px){.programs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.top img{width:142px;display:none;}.top .home{font-size:11px;padding:9px 11px}.hero{padding:75px 0 83px}.hero h1{letter-spacing:-1px}.hero-title{gap:15px}.hero-title img{width:300px}.hero p{font-size:16px}.intro{padding-top:55px}.programs{grid-template-columns:1fr;gap:18px;padding-bottom:65px}.art{height:180px}.program-body{padding:24px}.program h3{font-size:29px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="https://radioluzelouvor.com.br" target="_blank" rel="noopener"><img src="https://songs.horizon4282.com.br/file/horizon4282/images/logo-radio-luz-louvor.png" alt="Rádio Luz e Louvor"></a><a class="home" href="https://radioluzelouvor.com.br" target="_blank" rel="noopener">Site da Rádio ↗</a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">Rádio Luz e Louvor apresenta</div><div class="hero-title"><img src="https://songs.horizon4282.com.br/file/horizon4282/images/logo-radio-luz-louvor.png" alt="Rádio Luz e Louvor"><h1>Nossos <em>Programas</em></h1></div><p>Palavras que acolhem, reflexões que inspiram e momentos de oração para acompanhar sua caminhada. Escolha um programa e encontre uma mensagem para o seu dia.</p><div class="hero-rule"></div></div></section>
+<section class="wrap intro" id="programas"><div class="kicker">Uma programação feita para você</div><h2>Ouça, reflita e compartilhe</h2><p>Conheça os espaços de fé, espiritualidade, diálogo e cuidado presentes na programação da Rádio Luz e Louvor.</p></section>
+<div class="wrap"><section id="program-grid" class="programs" aria-label="Lista de programas"></section></div>
+<section class="access"><div class="wrap"><div class="kicker">Rádio Luz e Louvor</div><h2>Sempre com você</h2><p>Além dos programas, acompanhe nossa programação pelo navegador, aplicativo ou transmissão ao vivo no YouTube.</p><div class="access-links"><a href="https://horizon4282.com.br/radio-luz-louvor" target="_blank" rel="noopener">♫ Ouvir Web Rádio ↗</a><a class="secondary" href="https://play.google.com/store/search?q=R%C3%A1dio%20Luz%20e%20Louvor&c=apps" target="_blank" rel="noopener">▣ Procurar aplicativo ↗</a><a class="secondary" href="https://www.youtube.com/@radioluzlouvor/live" target="_blank" rel="noopener">▶ YouTube ao vivo ↗</a></div></div></section>
+</main>
+<footer><strong>Rádio Luz e Louvor</strong>Uma programação de fé, esperança e companhia.<br>Paróquia Divino Pai Eterno</footer>
+<!-- EDITE SOMENTE ESTE JSON PARA ALTERAR OS PROGRAMAS. No campo "url", informe o endereço publicado da página de cada programa. Se a URL do podcast estiver vazia, o botão Podcast abrirá a Web Rádio. O campo youtube é opcional; se vazio, abre o canal oficial da rádio. -->
+<script type="application/json" id="programas-json">
+[
+  {"nome":"Mensagem de Esperança","categoria":"Reflexão e esperança","descricao":"Uma palavra de fé, uma pausa para refletir e uma mensagem de esperança para iluminar o caminho.","apresentador":"Narração de Roque Fernando","icone":"sunrise","cor1":"#12344f","cor2":"#6593a5","url":"","youtube":""},
+  {"nome":"Palavra que Ilumina","categoria":"Evangelho e reflexão","descricao":"Homilias e reflexões que ajudam a acolher a Palavra de Deus e levá-la para a vida cotidiana.","apresentador":"Padre João Vitor","icone":"book","cor1":"#173a59","cor2":"#8ca9b8","url":"","youtube":""},
+  {"nome":"Oremos Juntos","categoria":"Oração","descricao":"Um convite para reservar um momento do dia à oração, à confiança e à comunhão com Deus.","apresentador":"Roque Fernando","icone":"hands","cor1":"#385d53","cor2":"#9bb8a1","url":"","youtube":""},
+  {"nome":"Nota Suave","categoria":"Ciência, saúde e reflexão","descricao":"Um toque de reflexão em ciência e saúde para tornar seu dia melhor.","apresentador":"Com Andrea Tomazela","icone":"heart","cor1":"#315f50","cor2":"#a1b584","url":"","youtube":""},
+  {"nome":"Entre Nós","categoria":"Conversas e acolhimento","descricao":"Um espaço para conversar, refletir e compartilhar assuntos que fazem parte da nossa vida.","apresentador":"Pedro Pascucci","icone":"chat","cor1":"#755c75","cor2":"#c1a3bb","url":"","youtube":""},
+  {"nome":"Terço Bizantino","categoria":"Espiritualidade e oração","descricao":"Um momento de recolhimento e oração, para cultivar a fé e a paz interior.","apresentador":"Roque Fernando","icone":"cross","cor1":"#7a6042","cor2":"#c7ad79","url":"","youtube":""}
+]
+</script>
+<script>
+(()=>{'use strict';
+const icons={
+ sunrise:'<path d="M9 18H3m18 0h-6M12 3v3M4.9 10.9l-2.1-2.1m18.4 0-2.1 2.1M3 22h18M5 18a7 7 0 0 1 14 0"/><path d="M12 10v5m-2-2 2 2 2-2"/>',
+ book:'<path d="M12 7c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V6c-3-1-6-1-9 1Zm0 0v13"/><path d="M7 10h2m6 0h2M7 14h2m6 0h2"/>',
+ hands:'<path d="M12 20c-4-3-8-6-8-10 0-2 2-3 4-1l4 4 4-4c2-2 4-1 4 1 0 4-4 7-8 10Z"/><path d="M3 19h6m6 0h6"/>',
+ heart:'<path d="M20.8 8.6c0 5-8.8 11.1-8.8 11.1S3.2 13.6 3.2 8.6a4.6 4.6 0 0 1 8.8-1.8 4.6 4.6 0 0 1 8.8 1.8Z"/><path d="M7 12h3l2-3 2 6 2-3h2"/>',
+ chat:'<path d="M20 11a8 8 0 0 1-8 8 9 9 0 0 1-3-.5L4 20l1.5-4A8 8 0 1 1 20 11Z"/><path d="M8 11h8m-8 3h5"/>',
+ cross:'<path d="M10 3h4v6h6v4h-6v8h-4v-8H4V9h6Z"/><path d="M7 6h10"/>'
+};
+let data=[];try{data=JSON.parse(document.getElementById('programas-json').textContent);if(!Array.isArray(data))throw Error('Formato inválido');}catch(err){console.error(err);document.getElementById('program-grid').textContent='Não foi possível carregar os programas. Verifique o JSON.';return;}
+const grid=document.getElementById('program-grid');data.forEach(item=>{const article=document.createElement('article');article.className='program';const art=document.createElement('div');art.className='art';art.style.setProperty('--a',item.cor1||'#173a59');art.style.setProperty('--b',item.cor2||'#7594a4');art.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+(icons[item.icone]||icons.sunrise)+'</svg>';const body=document.createElement('div');body.className='program-body';const cat=document.createElement('div');cat.className='program-type';cat.textContent=item.categoria||'Programa';const name=document.createElement('h3');name.textContent=item.nome||'Programa';const desc=document.createElement('p');desc.textContent=item.descricao||'';body.append(cat,name,desc);if(item.apresentador){const host=document.createElement('div');host.className='host';host.textContent=item.apresentador;body.append(host);}const link=document.createElement('a');link.className='action';link.href=(typeof item.url==='string' && /^https?:\/\//i.test(item.url))?item.url:'https\://horizon4282.com.br/radio-luz-louvor';link.target='_blank';link.rel='noopener noreferrer';link.textContent='Podcast ↗';link.setAttribute('aria-label','Ouvir podcast '+(item.nome||'programa'));const actions=document.createElement('div');actions.className='program-actions';actions.append(link);const youtube=document.createElement('a');youtube.className='action youtube-action';youtube.href=(typeof item.youtube==='string' && /^https?:\/\//i.test(item.youtube))?item.youtube:'https://www.youtube.com/@radioluzlouvor';youtube.target='_blank';youtube.rel='noopener noreferrer';youtube.textContent='YouTube ↗';youtube.setAttribute('aria-label','Assistir '+(item.nome||'programa')+' no YouTube');actions.append(youtube);body.append(actions);article.append(art,body);grid.append(article);});
+})();
+
+document.querySelectorAll('article')[2].style.display='none'
+document.querySelectorAll('article')[4].style.display='none'
+let art1 = document.querySelectorAll('article')[0]
+let art2 = document.querySelectorAll('article')[1]
+let art3 = document.querySelectorAll('article')[3]
+//art1.querySelector('.program-actions').querySelectorAll('.action')[0].style.backgroundColor='red'
+art1.querySelector('.program-actions').querySelectorAll('.action')[0].setAttribute('href',
+'https://horizon4282.com.br/programa-mensagem-de-esperanca')
+art2.querySelector('.program-actions').querySelectorAll('.action')[0].setAttribute('href',
+'https://horizon4282.com.br/programa-palavra-que-ilumina')
+art3.querySelector('.program-actions').querySelectorAll('.action')[0].setAttribute('href',
+'https://horizon4282.com.br/programa-nota-suave')
+
+
+
+</script>
+</body>
+</html>
