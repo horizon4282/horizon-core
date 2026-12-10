@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nexus V14 | Rádio Luz e Louvor</title><style>*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at center,#10243b 0%,#070c18 60%,#03050a 100%);color:#eaf5ff;font-family:Arial,sans-serif;min-height:100vh;overflow:hidden}main{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:5vh 20px 4vh;text-align:center}header small{letter-spacing:.32em;color:#d8b976;font-size:clamp(12px,1.3vw,18px)}h1{font-size:clamp(28px,4vw,58px);letter-spacing:.16em;margin:14px 0 0;font-weight:400}.stage{position:relative;width:min(82vw,74vh,760px);aspect-ratio:1;display:grid;place-items:center}.halo{position:absolute;inset:5%;border:1px solid #72dfff33;border-radius:50%;box-shadow:0 0 80px #1b9ff522}.halo:nth-child(2){inset:0;border-color:#d9b76a22;animation:spin 28s linear infinite;border-style:dashed}canvas{width:100%;height:100%;filter:drop-shadow(0 0 25px #32c8ff77)}@keyframes spin{to{transform:rotate(360deg)}}.subtitle{color:#b5c6d7;letter-spacing:.13em;font-size:clamp(12px,1.3vw,18px)}.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}button{background:#132940;border:1px solid #4385a8;color:#eaf7ff;padding:12px 18px;border-radius:24px;cursor:pointer;font-size:14px}button:hover{background:#205078}.controls.hidden,#status.hidden{display:none}#fullFallback{display:none;position:fixed;bottom:22px;right:22px;z-index:10}#fullFallback.visible{display:block}#status{font-size:13px;color:#d5b878;margin-top:14px;min-height:20px}footer{font-size:12px;color:#7890a5}@media(max-width:600px){.stage{width:94vw}main{padding:35px 12px}}
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nexus V15 | Rádio Luz e Louvor</title><style>*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at center,#10243b 0%,#070c18 60%,#03050a 100%);color:#eaf5ff;font-family:Arial,sans-serif;min-height:100vh;overflow:hidden}main{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:5vh 20px 4vh;text-align:center}header small{letter-spacing:.32em;color:#d8b976;font-size:clamp(12px,1.3vw,18px)}h1{font-size:clamp(28px,4vw,58px);letter-spacing:.16em;margin:14px 0 0;font-weight:400}.stage{position:relative;width:min(82vw,74vh,760px);aspect-ratio:1;display:grid;place-items:center}.halo{position:absolute;inset:5%;border:1px solid #72dfff33;border-radius:50%;box-shadow:0 0 80px #1b9ff522}.halo:nth-child(2){inset:0;border-color:#d9b76a22;animation:spin 28s linear infinite;border-style:dashed}canvas{width:100%;height:100%;filter:drop-shadow(0 0 25px #32c8ff77)}@keyframes spin{to{transform:rotate(360deg)}}.subtitle{color:#b5c6d7;letter-spacing:.13em;font-size:clamp(12px,1.3vw,18px)}.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}button{background:#132940;border:1px solid #4385a8;color:#eaf7ff;padding:12px 18px;border-radius:24px;cursor:pointer;font-size:14px}button:hover{background:#205078}.controls.hidden,#status.hidden{display:none}#fullFallback{display:none;position:fixed;bottom:22px;right:22px;z-index:10}#fullFallback.visible{display:block}#status{font-size:13px;color:#d5b878;margin-top:14px;min-height:20px}footer{font-size:12px;color:#7890a5}@media(max-width:600px){.stage{width:94vw}main{padding:35px 12px}}
 body.waiting main{opacity:0;pointer-events:none}main{transition:opacity 1.2s}
 body.booting main{opacity:1}body.booting .stage{animation:nexusWake 9s ease-in-out both}body.closing .stage{animation:nexusSleep 6s ease-in-out forwards}body.closing header,body.closing .subtitle,body.closing footer{animation:fadeOut 5s ease forwards}
 @keyframes nexusWake{0%{transform:scale(.008);opacity:0;filter:brightness(.15)}15%{transform:scale(.045);opacity:.65;filter:brightness(.6)}33%{transform:scale(.14);opacity:1;filter:brightness(1.3)}55%{transform:scale(.38);filter:brightness(1.9)}78%{transform:scale(.85);filter:brightness(1.5)}100%{transform:scale(1);opacity:1;filter:brightness(1)}}@keyframes nexusSleep{0%{transform:scale(1);opacity:1;filter:brightness(1)}40%{transform:scale(.6);filter:brightness(1.6)}75%{transform:scale(.12);opacity:.8;filter:brightness(1.3)}100%{transform:scale(0);opacity:0;filter:brightness(0)}}@keyframes fadeOut{to{opacity:0}}
@@ -82,13 +82,13 @@ function draw(t){
 }orbFrame=requestAnimationFrame(draw);
 </script><div id="waiting" aria-label="Nexus em espera"><div class="wait-center"><div class="seed"></div><div class="wait-label">NEXUS EM ESPERA</div><button id="waitActivate" type="button">Ativar Nexus</button></div></div>
 <div id="slide"><div class="empty" id="slideEmpty"></div><img id="slideImg" hidden alt="Imagem da apresentação"><video id="slideVideo" hidden playsinline controls></video></div>
-<div id="setupPanel"><h2>Preparação • Nexus V14</h2><p>Conecte o áudio da aba do ChatGPT para animar a esfera. A esfera usa o áudio compartilhado. As palavras-chave ainda dependem do microfone (experimental): a captura de áudio da aba NÃO é transcrita automaticamente. Prepare as mídias e teste o vídeo antes do evento. Os controles ficam ocultos durante a apresentação.</p>
+<div id="setupPanel"><h2>Preparação • Nexus V15</h2><p>Conecte o áudio da aba do ChatGPT para animar a esfera. A esfera usa o áudio compartilhado. As palavras-chave ainda dependem do microfone (experimental): a captura de áudio da aba NÃO é transcrita automaticamente. Prepare as mídias e teste o vídeo antes do evento. Os controles ficam ocultos durante a apresentação.</p>
 <div class="actions"><button id="setupConnect">Conectar áudio da aba</button><button id="setupListen">Ativar reconhecimento</button><button id="setupDemo">Testar esfera</button><button id="setupClose">Pronto para apresentar</button><button id="setupPlay">Testar vídeo da Cecília</button></div>
 <label>Proodos — imagem</label><input id="mediaProodos" placeholder="https://.../proodos.jpg">
 <label>Cecília Luz — imagem 1</label><input id="mediaCecilia1" placeholder="https://.../cecilia-1.jpg">
 <label>Cecília Luz — imagem 2</label><input id="mediaCecilia2" placeholder="https://.../cecilia-2.jpg">
 <label>Cecília Luz — imagem 3</label><input id="mediaCecilia3" placeholder="https://.../cecilia-3.jpg">
-<label>Cecília Luz — vídeo</label><input id="mediaCecilia" placeholder="cecilia-jesus-e-o-senhor.mp4">
+<label>Cecília Luz — vídeo de apresentação</label><input id="mediaCecilia" placeholder="apresenta-cecilia-luz.mp4"><label>Jesus é o Senhor — vídeo</label><input id="mediaJesus" placeholder="cecilia-jesus-e-o-senhor.mp4"><div class="actions"><button id="setupJesus">Testar Jesus é o Senhor</button></div>
 <label>Ministério Luz e Louvor — imagem 1</label><input id="mediaMinisterio1" placeholder="https://.../ministerio-1.jpg">
 <label>Ministério Luz e Louvor — imagem 2</label><input id="mediaMinisterio2" placeholder="https://.../ministerio-2.jpg">
 <label>Ministério Luz e Louvor — imagem 3</label><input id="mediaMinisterio3" placeholder="https://.../ministerio-3.jpg">
@@ -96,7 +96,7 @@ function draw(t){
 <label>Projetos validados — imagem</label><input id="mediaProjetos" placeholder="https://.../projetos-validados.jpg">
 <label>Apoio à catequese infantil — imagem</label><input id="mediaCatequese" placeholder="https://.../catequese-infantil.jpg">
 
-<h2 style="margin-top:20px">Novas telas • V14</h2>
+<h2 style="margin-top:20px">Novas telas • V15</h2>
 <p>Por padrão, as imagens são procuradas na mesma pasta do HTML. Altere os endereços se necessário.</p>
 <label>Missão 2027</label><input id="media_missao2027" placeholder="missao-juntos-2027.png">
 <label>Prestação de contas</label><input id="media_contas" placeholder="prestacao-de-contas.png">
@@ -114,7 +114,7 @@ function draw(t){
 <div id="hint"></div>
 <script>
 const $=id=>document.getElementById(id);window.addEventListener('error',e=>{const x=document.getElementById('stateV5');if(x)x.textContent='Erro: '+e.message});
-const mediaKeys={proodos:'mediaProodos',cecilia1:'mediaCecilia1',cecilia2:'mediaCecilia2',cecilia3:'mediaCecilia3',cecilia:'mediaCecilia',ministerio1:'mediaMinisterio1',ministerio2:'mediaMinisterio2',ministerio3:'mediaMinisterio3',radio:'mediaRadio',projetos:'mediaProjetos',catequese:'mediaCatequese'};
+const mediaKeys={proodos:'mediaProodos',cecilia1:'mediaCecilia1',cecilia2:'mediaCecilia2',cecilia3:'mediaCecilia3',cecilia:'mediaCecilia',jesus:'mediaJesus',ministerio1:'mediaMinisterio1',ministerio2:'mediaMinisterio2',ministerio3:'mediaMinisterio3',radio:'mediaRadio',projetos:'mediaProjetos',catequese:'mediaCatequese'};
 const labels={proodos:'PROODOS',cecilia:'CECÍLIA LUZ',ministerio:'MINISTÉRIO LUZ E LOUVOR',radio:'RÁDIO LUZ E LOUVOR',projetos:'PROJETOS VALIDADOS',catequese:'APOIO À CATEQUESE INFANTIL',video:'CECÍLIA LUZ — APRESENTAÇÃO'};
 let activated=false,booting=false,closing=false,closed=false,activeSlide=null,recognition=null,recognizing=false;
 
@@ -123,7 +123,7 @@ for(const [key,item] of Object.entries(newScreens)){mediaKeys[key]="media_"+key;
 const mediaKey='nexus-v9-media';
 const oldMedia=JSON.parse(localStorage.getItem('nexus-v5-media')||'{}');
 let media=JSON.parse(localStorage.getItem(mediaKey)||'{}');
-if(!localStorage.getItem('nexus-v14-video-initialized')){media.cecilia='cecilia-jesus-e-o-senhor.mp4';localStorage.setItem(mediaKey,JSON.stringify(media));localStorage.setItem('nexus-v14-video-initialized','1');}
+if(!localStorage.getItem('nexus-v15-video-initialized')){media.cecilia='apresenta-cecilia-luz.mp4';media.jesus='cecilia-jesus-e-o-senhor.mp4';localStorage.setItem(mediaKey,JSON.stringify(media));localStorage.setItem('nexus-v15-video-initialized','1');}
 for(const [key,id] of Object.entries(mediaKeys)){
  if(media[key]===undefined)media[key]=oldMedia[key]||newScreens[key]?.file||'';
  $(id).value=media[key]||'';
@@ -136,7 +136,7 @@ function normalize(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\
 function clearCarousel(){if(carouselTimer){clearInterval(carouselTimer);carouselTimer=null}}
 function preloadCecilia(){
  const v=$('slideVideo'),url=(media.cecilia||'').trim();
- if(activeSlide==='video' || (!v.paused && !v.ended))return;
+ if((activeSlide==='video'||activeSlide==='jesusvideo') || (!v.paused && !v.ended))return;
  if(!url){v.pause();v.removeAttribute('src');v.load();return}
  if(v.getAttribute('src')!==url){v.src=url;v.preload='auto';v.load()}
 }
@@ -159,7 +159,7 @@ function activate(){
 }
 function back(){
  if(closing||closed)return;
- clearPendingSlide();activeSlide=null;clearCarousel();
+ clearPendingSlide();$('slideVideo').pause();activeSlide=null;clearCarousel();
  setVideoPriority(false);
  $('slide').classList.remove('show');
  slideCleanupTimer=setTimeout(()=>{if(!activeSlide)stopSlideMedia()},2000);
@@ -167,7 +167,7 @@ function back(){
 }
 function openSlide(key){
  clearPendingSlide();stopSlideMedia(key==='video');activeSlide=key;
- setVideoPriority(key==='video');
+ setVideoPriority(key==='video'||key==='jesusvideo');
  $('slide').classList.add('opening');
  $('slide').classList.add('show');
  requestAnimationFrame(()=>requestAnimationFrame(()=>$('slide').classList.remove('opening')));
@@ -194,7 +194,8 @@ function showAnchor(key){
  status('Exibindo '+labels[key]);return true;
 }
 function prepareVideo(){
- if(!activated||closing||closed||used.has('video'))return false;
+ if(!activated||closing||closed)return false;
+ used.delete('play');
  used.add('video');openSlide('video');
  const url=(media.cecilia||'').trim();
  if(url){const v=$('slideVideo');if(v.getAttribute('src')!==url){v.src=url;v.preload='auto';v.load()}v.hidden=false;v.controls=false}
@@ -208,6 +209,15 @@ async function playCecilia(){
  if(!v.getAttribute('src')){status('Configure o vídeo da Cecília Luz.');return}
  try{await v.play();used.add('play');status('Vídeo da Cecília Luz em reprodução.')}
  catch(e){status('O navegador bloqueou o vídeo: '+e.message);v.controls=true}
+}
+async function playJesus(){
+ if(!activated||closing||closed)return;
+ const url=(media.jesus||'').trim();
+ if(!url){status('Configure o vídeo Jesus é o Senhor.');return;}
+ openSlide('jesusvideo');
+ const v=$('slideVideo');v.src=url;v.preload='auto';v.hidden=false;v.controls=false;
+ try{await v.play();status('Jesus é o Senhor em reprodução.');}
+ catch(e){status('O navegador bloqueou o vídeo: '+e.message);v.controls=true;}
 }
 $('slideVideo').addEventListener('ended',()=>{if(!closing&&!closed)back()});
 $('slideVideo').addEventListener('error',()=>status('Erro no vídeo. Confira o endereço e o formato MP4.'));
@@ -271,7 +281,7 @@ function processWords(raw){
  if(cmd==='voltar'){back();return}
  if(!activated)return;
  if(cmd==='fechar')farewell();
- else if(cmd==='jesusvideo'){if(activeSlide!=='video'){used.delete('video');used.delete('play');prepareVideo();}playCecilia();}
+ else if(cmd==='jesusvideo')playJesus();
   else if(cmd==='video')prepareVideo();
  else if(cmd==='play')playCecilia();
  else showAnchor(cmd);
@@ -337,8 +347,9 @@ $('waitActivate').onclick=()=>{activate();enterFullscreen()};
 $('setupConnect').onclick=()=>$('connect').click();
 $('setupDemo').onclick=()=>{$('demo').click();status('Modo demonstração ligado.')};
 $('setupClose').onclick=()=>{panel(false);if(!activated)document.body.classList.add('waiting')};
-$('setupPlay').onclick=()=>{if(!activated){status('Ative o Nexus primeiro.');return}if(!used.has('video'))prepareVideo();playCecilia()};
+$('setupPlay').onclick=()=>{if(!activated){status('Ative o Nexus primeiro.');return}prepareVideo();playCecilia()};
 $('testNewScreen').onclick=()=>{if(showAnchor($('newScreenSelect').value))panel(false);else status('Ative o Nexus primeiro.');};
+$('setupJesus').onclick=()=>{panel(false);playJesus()};
 $('setupActivate').onclick=activate;
 $('setupBack').onclick=back;
 $('setupReset').onclick=reset;
