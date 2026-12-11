@@ -254,7 +254,7 @@ function processWords(raw){
  if(/\b(nos vemos no futuro)\b/.test(s))cmd='fechar';
  else if(/\b(seguinte|voltar)\b/.test(s))cmd='voltar';
  else if(/\b(jesus e o senhor)\b/.test(s))cmd='jesusvideo';
-  else if(/\b( digital)\b/.test(s))cmd='play';
+  else if(/\b(nossa artista digital)\b/.test(s))cmd='play';
  else if(/\b(projetos que deram certo)\b/.test(s))cmd='projetos';
  else if(/\b(aventuras de lia)\b/.test(s))cmd='catequese';
  else if(/\b(video da cecilia)\b/.test(s))cmd='video';
@@ -262,7 +262,7 @@ function processWords(raw){
  else if(/\b(origem de tudo)\b/.test(s))cmd='ministerio';
  else if(/\b(radio da nossa igreja)\b/.test(s))cmd='radio';
  else if(/\b(conhecer a cecilia)\b/.test(s))cmd='cecilia';
-  else if(/\b(missao 2027|missao dois mil e vinte e sete)\b/.test(s))cmd='missao2027';
+  else if(/\b(para o novo ano)\b/.test(s))cmd='missao2027';
   else if(/\b(prestacao de contas)\b/.test(s))cmd='contas';
   else if(/\b(projetos para 2027|projetos para dois mil e vinte e sete|projetos 2027)\b/.test(s))cmd='projetos2027';
   else if(/\b(mensagem de esperanca)\b/.test(s))cmd='esperanca';
@@ -270,9 +270,9 @@ function processWords(raw){
   else if(/\b(nota suave)\b/.test(s))cmd='nota';
   else if(/\b(ingles para todos)\b/.test(s))cmd='hope';
   else if(/\b(novo aplicativo)\b/.test(s))cmd='luzeirinhos';
-  else if(/\b(conhecer os programas)\b/.test(s))cmd='podcasts';
+  else if(/\b(vamos aos programas)\b/.test(s))cmd='podcasts';
   else if(/\b(corrida da fe)\b/.test(s))cmd='corrida';
-  else if(/\b(alcance digital|resultados digitais)\b/.test(s))cmd='alcance';
+  else if(/\b(resultados digitais)\b/.test(s))cmd='alcance';
  else if(/\b(instituto)\b/.test(s))cmd='proodos';
  if(!cmd||closing||closed)return;
  const now=performance.now();if(lastCommand===cmd&&now-lastCommandAt<2400)return;
