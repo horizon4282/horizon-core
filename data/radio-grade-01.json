@@ -17,19 +17,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/0-Programa-Meia-Noite-com-Deus-0h.mp3"
         },
         {
-          "title": "Imensidão",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/imensidao.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/rainha-da-paz.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/principe-da-paz.mp3",
+          "title": "Príncipe da Paz",
+          "duration": 329
         },
         {
-          "title": "Santo Santo Santo",
-          "duration": 122,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-santo-santo-santo-v2.mp3"
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -37,19 +57,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-03.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 273,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-guarda-me-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jesus-my-Lord.mp3",
+          "title": "Jesus My Lord",
+          "duration": 172
         },
         {
-          "title": "Espirito Santo Salvador",
-          "duration": 281,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-espirito-santo-salvador.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
-          "title": "Força do Inacreditável",
-          "duration": 282,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-forca-do-inacreditavel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Nota Suave",
@@ -57,19 +92,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/andrea-nota-suave-012.mp3"
         },
         {
-          "title": "Dom do Céu",
-          "duration": 273,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-dom-do-ceu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-maria-santissima.mp3",
+          "title": "Maria Santíssima",
+          "duration": 225
         },
         {
-          "title": "Isso Vai Passar",
-          "duration": 264,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/isso-vai-passar.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
-          "title": "Sustenta Tua Fé",
-          "duration": 292,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-sustenta-tua-fe.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Zezé & Toninho",
@@ -77,19 +127,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/agradece-zeze-toninho.mp3"
         },
         {
-          "title": "Nenhum Mal Prevalecerá",
-          "duration": 284,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/nenhum-mal-prevalecera.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-he-aqui-tu-Madre.mp3",
+          "title": "He Aqui Tu Madre",
+          "duration": 194
         },
         {
-          "title": "Compartilhe",
-          "duration": 265,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tu-es-a-salvacao.mp3"
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
-          "title": "Pois Ele é o Renovo",
-          "duration": 280,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-pois-ele-e-o-renovo.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Quinta de Adoração",
@@ -115,24 +180,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-Programa-Vigilia-de-Fe-1h.mp3"
         },
         {
-          "title": "Eu Quero o Céu",
-          "duration": 213,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/eu-quero-o-ceu-mkt.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-gloria-a-Deus-nas-alturas-v2.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-gloria-a-Deus-nas-alturas-v1.mp3",
+          "title": "Glória a Deus nas Alturas (V1)",
+          "duration": 201
         },
         {
-          "title": "Asas da Paz",
-          "duration": 215,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-asas-da-paz.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 188,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-instrumental-010.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -140,19 +220,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 201,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-gloria-a-Deus-nas-alturas-v1.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-gloria-a-Deus-nas-alturas-v2.mp3",
+          "title": "Glória a Deus nas Alturas (V2)",
+          "duration": 194
         },
         {
-          "title": "Come to Me Spirit of Life",
-          "duration": 214,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-come-to-me-spirit-of-life.mp3"
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
-          "title": "Força do Alto",
-          "duration": 208,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-instrumental-004.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -160,24 +245,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-03.mp3"
         },
         {
-          "title": "He Aqui Tu Madre",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-he-aqui-tu-madre.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
         },
         {
-          "title": "Tem Misericórdia",
-          "duration": 199,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-tem-misericordia.mp3"
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
-          "title": "Refúgio Divino",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-instrumental-009.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/maria-doce-imaculada.mp3",
+          "title": "Maria Doce Imaculada",
+          "duration": 309
         },
         {
-          "title": "Dom Celestial",
-          "duration": 185,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-instrumental-005.mp3"
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -185,19 +280,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle--short.mp3"
         },
         {
-          "title": "Toma Minha Vida Seja Tua",
-          "duration": 163,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-toma-minha-vida-e-seja-tua.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
         },
         {
-          "title": "Em Mim Avivamento",
-          "duration": 173,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-em-mim-avivamento.mp3"
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
-          "title": "Santo Santo Santo",
-          "duration": 122,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-santo-santo-santo-v2.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3",
+          "title": "Deus Poderoso",
+          "duration": 287
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Inscrições Catequese",
@@ -205,19 +305,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/inscricoes-catquese.mp3"
         },
         {
-          "title": "You Are Our Tower",
-          "duration": 177,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-you-are-our-tower.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
         },
         {
-          "title": "Your Name Is Hope",
-          "duration": 207,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-your-name-is-hope.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
-          "title": "Tua Restauração",
-          "duration": 199,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-tua-restauracao.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -243,9 +348,9 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-Programa-salmos-da-madrugada-2h.mp3"
         },
         {
-          "title": "Quero Te Encontrar",
-          "duration": 332,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/08-quero-te-encontrar.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-graca-inabalavel.mp3",
@@ -253,14 +358,34 @@
           "duration": 359
         },
         {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
           "title": "Cantinho Caseiro",
           "duration": 44,
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Pão Descido do Céu",
-          "duration": 333,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/pao-descido-do-ceu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -268,9 +393,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-03.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 349,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-me-leva-ate-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-he-aqui-tu-Madre.mp3",
+          "title": "He Aqui Tu Madre",
+          "duration": 194
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -278,14 +418,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-012.mp3"
         },
         {
-          "title": "Ele Vai Reinar",
-          "duration": 316,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/ele-vai-reinar.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
         },
         {
-          "title": "Grandioso És Tu",
-          "duration": 349,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-grandioso-es-tu.mp3"
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-divino-pai-eterno.mp3",
+          "title": "Divino Pai Eterno",
+          "duration": 373
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
           "title": "MaryMaModas",
@@ -293,9 +443,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/MaryMaModas-002.mp3"
         },
         {
-          "title": "A Paz de Jesus",
-          "duration": 400,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/a-paz-de-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
           "title": "Quinta de Adoração",
@@ -303,9 +458,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/missa-quinta-adoracao.mp3"
         },
         {
-          "title": "Príncipe da Paz",
-          "duration": 329,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/principe-da-paz.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
           "title": "Entre Nós - Pedro Pascucci",
@@ -331,19 +491,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-Programa-clamor-da-misericordia-3h.mp3"
         },
         {
-          "title": "Creio em Ti",
-          "duration": 243,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/12-creio-em-ti.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Harp of Mercy",
-          "duration": 228,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-harp-of-mercy.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-grandioso-es-tu.mp3",
+          "title": "Grandioso És Tu",
+          "duration": 349
         },
         {
-          "title": "Fôlego de Deus",
-          "duration": 259,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-folego-de-deus.mp3"
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -351,19 +521,44 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-tens-piedade-de-mim.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
         },
         {
-          "title": "Quebra Minha Estrutura",
-          "duration": 271,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-quebra-minha-estrtura.mp3"
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 267,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santo-majestoso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-anjo-fiel.mp3",
+          "title": "Anjo Fiel",
+          "duration": 279
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Comunidade Padre Pio",
@@ -371,19 +566,44 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-padre-pio.mp3"
         },
         {
-          "title": "Os Sete Dons",
-          "duration": 252,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/os-sete-dons.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-ave-maria.mp3",
+          "title": "Ave Maria",
+          "duration": 105
         },
         {
-          "title": "Tu És a Salvação",
-          "duration": 265,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tu-es-a-salvacao.mp3"
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
-          "title": "Imensidão",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/imensidao.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-santo-santo-santo-v2.mp3",
+          "title": "Santo Santo Santo",
+          "duration": 122
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Zezé & Toninho",
@@ -391,19 +611,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/agradece-zeze-toninho.mp3"
         },
         {
-          "title": "Dom do Céu",
-          "duration": 273,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-dom-do-ceu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
         },
         {
-          "title": "Compartilhe",
-          "duration": 260,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/para-me-libertar.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
-          "title": "Isso Vai Passar",
-          "duration": 264,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/isso-vai-passar.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
           "title": "Nota Suave",
@@ -429,24 +654,49 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-Programa-Madrugada-com-Deus-4h.mp3"
         },
         {
-          "title": "Força do Alto",
-          "duration": 208,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-instrumental-004.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 185,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-instrumental-005.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/ele-vai reinar.mp3",
+          "title": "Ele Vai Reinar",
+          "duration": 316
         },
         {
-          "title": "Glória a Deus nas Alturas",
-          "duration": 201,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-gloria-a-Deus-nas-alturas-v1.mp3"
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 177,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-you-are-our-tower.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/batiza-me-senhor.mp3",
+          "title": "Batiza-me Senhor",
+          "duration": 302
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -454,39 +704,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-instrumental-009.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
         },
         {
-          "title": "Glória a Deus nas Alturas",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-gloria-a-Deus-nas-alturas-v2.mp3"
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
-          "title": "Ave Maria",
-          "duration": 87,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-ave-maria.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
         },
         {
-          "title": "Rádio Luz e Louvor",
-          "duration": 9,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle--short.mp3"
-        },
-        {
-          "title": "Tua Restauração",
-          "duration": 199,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-tua-restauracao.mp3"
-        },
-        {
-          "title": "He Aqui Tu Madre",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-he-aqui-tu-madre.mp3"
-        },
-        {
-          "title": "Pai Nosso",
-          "duration": 113,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-pai-nosso.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -494,19 +729,49 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle--short.mp3"
         },
         {
-          "title": "Em Mim Avivamento",
-          "duration": 173,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-em-mim-avivamento.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3",
+          "title": "Deus Poderoso",
+          "duration": 287
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 199,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-tem-misericordia.mp3"
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
         },
         {
-          "title": "Toma Minha Vida Seja Tua",
-          "duration": 163,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-toma-minha-vida-e-seja-tua.mp3"
+          "title": "Rádio Luz e Louvor",
+          "duration": 9,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle--short.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/principe-da-paz.mp3",
+          "title": "Príncipe da Paz",
+          "duration": 329
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -514,19 +779,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 188,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-instrumental-010.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
         },
         {
-          "title": "Your Name Is Hope",
-          "duration": 207,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-your-name-is-hope.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
-          "title": "Come to Me Spirit of Life",
-          "duration": 214,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-come-to-me-spirit-of-life.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -552,14 +822,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-Programa-Despertar-da-Fe-5h.mp3"
         },
         {
-          "title": "Sustenta Tua Fé",
-          "duration": 292,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-sustenta-tua-fe.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-entre-as-nuvens-surgir.mp3",
-          "title": "Entre as Nuvens, Ele Surgirá",
-          "duration": 307
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-gloria-a-Deus-nas-alturas-v1.mp3",
+          "title": "Glória a Deus nas Alturas (V1)",
+          "duration": 201
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -567,9 +852,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 315,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-de-ti-preciso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
         },
         {
           "title": "Catequese Perseverança",
@@ -577,14 +867,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/catequese-perseveranca.mp3"
         },
         {
-          "title": "Ele Vai Reinar",
-          "duration": 316,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/ele-vai-reinar.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-graca-inabalavel.mp3",
+          "title": "Graça Inabalável",
+          "duration": 359
         },
         {
-          "title": "Guardião Eterno",
-          "duration": 312,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/guardiao-eterno.mp3"
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Catequese Perseverança",
@@ -592,9 +892,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/catequese-perseveranca.mp3"
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-na-sombra-do-altissimo.mp3",
-          "title": "Na Sombra do Altíssimo",
-          "duration": 304
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-he-aqui-tu-Madre.mp3",
+          "title": "He Aqui Tu Madre",
+          "duration": 194
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Nota Suave",
@@ -602,14 +927,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/andrea-nota-suave-012.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 300,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-fonte-da-agua-viva.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 296,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/11-santa-dos-pobres.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-pai-nosso.mp3",
+          "title": "Pai Nosso",
+          "duration": 113
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -617,9 +952,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 322,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/Jesus-videira-santa.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
           "title": "Zezé & Toninho",
@@ -627,9 +967,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/agradece-zeze-toninho.mp3"
         },
         {
-          "title": "Maria Doce Imaculada",
-          "duration": 309,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/maria-doce-imaculada.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -660,14 +1005,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/terco-bizantino.mp3"
         },
         {
-          "title": "Guardião Eterno",
-          "duration": 312,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/guardiao-eterno.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 316,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/ele-vai-reinar.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-anjo-fiel.mp3",
+          "title": "Anjo Fiel",
+          "duration": 279
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -675,14 +1035,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "De Ti Preciso",
-          "duration": 315,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-de-ti-preciso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-grandioso-es-tu.mp3",
+          "title": "Grandioso És Tu",
+          "duration": 349
         },
         {
-          "title": "Desperta me",
-          "duration": 330,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/desperta-me.mp3"
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Inscrições Catequese",
@@ -690,14 +1050,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/inscricoes-catquese.mp3"
         },
         {
-          "title": "Ave Maria",
-          "duration": 87,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-ave-maria.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 332,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/08-quero-te-encontrar.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-divino-pai-eterno.mp3",
+          "title": "Divino Pai Eterno",
+          "duration": 373
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Catequese Perseverança",
@@ -705,14 +1085,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/catequese-perseveranca.mp3"
         },
         {
-          "title": "Jesus, Videira Santa",
-          "duration": 322,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/Jesus-videira-santa.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tu-es-a-salvacao.mp3",
+          "title": "Tu És a Salvação",
+          "duration": 265
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-entre-as-nuvens-surgir.mp3",
-          "title": "Entre as Nuvens, Ele Surgirá",
-          "duration": 307
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -720,9 +1100,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-03.mp3"
         },
         {
-          "title": "Príncipe da Paz",
-          "duration": 329,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/principe-da-paz.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -748,19 +1133,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-Programa-Palavra-e-Vida-7h.mp3"
         },
         {
-          "title": "Beleza Antiga",
-          "duration": 263,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-beleza-antiga.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 243,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/12-creio-em-ti.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/rainha-da-paz.mp3",
+          "title": "Rainha da Paz",
+          "duration": 272
         },
         {
-          "title": "Quebra Minha Estrutura",
-          "duration": 271,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-quebra-minha-estrtura.mp3"
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Entre Nós - Pedro Pascucci",
@@ -768,19 +1173,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/02-entre-nos.mp3"
         },
         {
-          "title": "Tu És a Salvação",
-          "duration": 265,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tu-es-a-salvacao.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-gloria-a-Deus-nas-alturas-v2.mp3",
+          "title": "Glória a Deus nas Alturas (V2)",
+          "duration": 194
         },
         {
-          "title": "Dom do Céu",
-          "duration": 273,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-dom-do-ceu.mp3"
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
-          "title": "Tens Piedade de Mim",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-tens-piedade-de-mim.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -788,19 +1208,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Sei que Estás Perto de Mim",
-          "duration": 224,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/sei-que-estas-perto-de-mim.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santo-majestoso.mp3",
+          "title": "Santo Majestoso",
+          "duration": 267
         },
         {
-          "title": "Asas da Paz",
-          "duration": 215,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-asas-da-paz.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 262,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/plenitude-eterna.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -808,19 +1233,49 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Rainha da Paz",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/rainha-da-paz.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
         },
         {
-          "title": "Santo Majestoso",
-          "duration": 267,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santo-majestoso.mp3"
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
-          "title": "Para me Libertar",
-          "duration": 260,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/para-me-libertar.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-pois-ele-e-o-renovo.mp3",
+          "title": "Pois Ele é o Renovo",
+          "duration": 280
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
+        },
+        {
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -828,19 +1283,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-012.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 273,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-guarda-me-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-bondade-sem-medida.mp3",
+          "title": "Bondade Sem Medida",
+          "duration": 276
         },
         {
-          "title": "Fôlego de Deus",
-          "duration": 259,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-folego-de-deus.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
-          "title": "Harp of Mercy",
-          "duration": 228,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-harp-of-mercy.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -848,19 +1308,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-013.mp3"
         },
         {
-          "title": "Bondade Sem Medida",
-          "duration": 276,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-bondade-sem-medida.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
         },
         {
-          "title": "Os Sete Dons",
-          "duration": 252,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/os-sete-dons.mp3"
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
         },
         {
-          "title": "Isso Vai Passar",
-          "duration": 264,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/isso-vai-passar.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santo-majestoso.mp3",
+          "title": "Santo Majestoso",
+          "duration": 267
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -868,19 +1333,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-012.mp3"
         },
         {
-          "title": "Imensidão",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/imensidao.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
         },
         {
-          "title": "Maria Santíssima",
-          "duration": 225,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-maria-santissima.mp3"
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 279,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-anjo-fiel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -888,19 +1358,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle--short.mp3"
         },
         {
-          "title": "Ave Maria",
-          "duration": 87,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-ave-maria.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/ele-vai reinar.mp3",
+          "title": "Ele Vai Reinar",
+          "duration": 316
         },
         {
-          "title": "Liberta-me do Mal",
-          "duration": 224,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/liberta-me-do-mal-rmk.mp3"
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
-          "title": "Eu Quero o Céu",
-          "duration": 213,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/eu-quero-o-ceu-mkt.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
           "title": "Bênção do Padre João Vitor",
@@ -926,19 +1411,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-Programa-Manha-da-Esperanca-9h.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 281,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-espirito-santo-salvador.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 293,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santa-fiel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/meu-eterno-bem.mp3",
+          "title": "Meu Eterno Bem",
+          "duration": 241
         },
         {
-          "title": "Tu És a Salvação",
-          "duration": 265,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tu-es-a-salvacao.mp3"
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -946,14 +1441,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-02.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 273,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-guarda-me-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
         },
         {
-          "title": "Quebra Minha Estrutura",
-          "duration": 271,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-quebra-minha-estrtura.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -961,14 +1456,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-012.mp3"
         },
         {
-          "title": "Pois Ele é o Renovo",
-          "duration": 280,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-pois-ele-e-o-renovo.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/maria-doce-imaculada.mp3",
+          "title": "Maria Doce Imaculada",
+          "duration": 309
         },
         {
-          "title": "Estou Aqui Jesus",
-          "duration": 287,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-estou-aqui-jesus.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -976,14 +1491,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-011.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 263,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-beleza-antiga.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-divino-pai-eterno.mp3",
+          "title": "Divino Pai Eterno",
+          "duration": 373
         },
         {
-          "title": "Curta o canal",
-          "duration": 309,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/maria-doce-imaculada.mp3"
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -991,14 +1506,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Santo Majestoso",
-          "duration": 267,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santo-majestoso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
         },
         {
-          "title": "Santo Anjo do Senhor",
-          "duration": 292,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-santo-anjo-do-senhor.mp3"
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1006,19 +1531,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-014.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 276,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-bondade-sem-medida.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Anjo Fiel",
-          "duration": 279,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-anjo-fiel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tu-es-a-salvacao.mp3",
+          "title": "Tu És a Salvação",
+          "duration": 265
         },
         {
-          "title": "Santo Santo Santo",
-          "duration": 122,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-santo-santo-santo-v2.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "MaryMaModas",
@@ -1026,14 +1571,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/MaryMaModas-002.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/rainha-da-paz.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jesus-my-Lord.mp3",
+          "title": "Jesus My Lord",
+          "duration": 172
         },
         {
-          "title": "Plenitude Eterna",
-          "duration": 262,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/plenitude-eterna.mp3"
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -1041,14 +1596,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-03.mp3"
         },
         {
-          "title": "Imensidão",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/imensidao.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
         },
         {
-          "title": "Sustenta Tua Fé",
-          "duration": 292,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-sustenta-tua-fe.mp3"
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3",
+          "title": "Deus Poderoso",
+          "duration": 287
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
           "title": "Bênção do Padre João Vitor",
@@ -1056,14 +1631,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Isso Vai Passar",
-          "duration": 264,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/isso-vai-passar.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
         },
         {
-          "title": "Dom do Céu",
-          "duration": 273,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-dom-do-ceu.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/principe-da-paz.mp3",
+          "title": "Príncipe da Paz",
+          "duration": 329
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -1071,14 +1656,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Força do Inacreditável",
-          "duration": 282,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-forca-do-inacreditavel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
         },
         {
-          "title": "Nenhum Mal Prevalecerá",
-          "duration": 284,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/nenhum-mal-prevalecera.mp3"
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -1104,19 +1699,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/11-Programa-Caminhos-do-ceu-11h.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 243,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/12-creio-em-ti.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-tens-piedade-de-mim.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-pai-nosso.mp3",
+          "title": "Pai Nosso",
+          "duration": 113
         },
         {
-          "title": "Quebra Minha Estrutura",
-          "duration": 271,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-quebra-minha-estrtura.mp3"
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -1124,19 +1739,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Harp of Mercy",
-          "duration": 228,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-harp-of-mercy.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tu-es-a-salvacao.mp3",
+          "title": "Tu És a Salvação",
+          "duration": 265
         },
         {
-          "title": "Liberta-me do Mal",
-          "duration": 224,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/liberta-me-do-mal-rmk.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 262,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/plenitude-eterna.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Nota Suave",
@@ -1144,14 +1774,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/andrea-nota-suave-012.mp3"
         },
         {
-          "title": "Sei que Estás Perto de Mim",
-          "duration": 224,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/sei-que-estas-perto-de-mim.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-anjo-fiel.mp3",
+          "title": "Anjo Fiel",
+          "duration": 279
         },
         {
-          "title": "Fôlego de Deus",
-          "duration": 259,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-folego-de-deus.mp3"
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1159,19 +1789,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Os Sete Dons",
-          "duration": 252,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/os-sete-dons.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
         },
         {
-          "title": "Para me Libertar",
-          "duration": 260,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/para-me-libertar.mp3"
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
-          "title": "Santo Majestoso",
-          "duration": 267,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santo-majestoso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-graca-inabalavel.mp3",
+          "title": "Graça Inabalável",
+          "duration": 359
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -1179,14 +1824,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Beleza Antiga",
-          "duration": 263,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-beleza-antiga.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
         },
         {
-          "title": "Maria Santíssima",
-          "duration": 225,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-maria-santissima.mp3"
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
           "title": "Catequese Perseverança",
@@ -1212,9 +1867,19 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/terco-bizantino.mp3"
         },
         {
-          "title": "Beleza Antiga",
-          "duration": 263,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-beleza-antiga.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-ave-maria.mp3",
+          "title": "Ave Maria",
+          "duration": 105
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Comunidade Padre Pio",
@@ -1222,9 +1887,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-padre-pio.mp3"
         },
         {
-          "title": "Divino Pai Eterno",
-          "duration": 373,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-divino-pai-eterno.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-santo-santo-santo-v2.mp3",
+          "title": "Santo Santo Santo",
+          "duration": 122
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Bênção do Padre João Vitor",
@@ -1232,9 +1912,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 376,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-yeshua-yeshua.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Horários da Matriz",
@@ -1242,9 +1927,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/missa-matriz.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 362,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/0-no-deserto-te-alimentei.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/meu-eterno-bem.mp3",
+          "title": "Meu Eterno Bem",
+          "duration": 241
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Nota Suave",
@@ -1252,9 +1942,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/andrea-nota-suave-013.mp3"
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-graca-inabalavel.mp3",
-          "title": "Graça Inabalável",
-          "duration": 359
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-bondade-sem-medida.mp3",
+          "title": "Bondade Sem Medida",
+          "duration": 276
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -1262,9 +1967,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-011.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 400,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/a-paz-de-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -1295,24 +2005,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/13-Programa-Tarde-da-Providencia-13h.mp3"
         },
         {
-          "title": "Come to Me Spirit of Life",
-          "duration": 214,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-come-to-me-spirit-of-life.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Harp of Mercy",
-          "duration": 228,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-harp-of-mercy.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/maria-doce-imaculada.mp3",
+          "title": "Maria Doce Imaculada",
+          "duration": 309
         },
         {
-          "title": "Bondade Sem Medida",
-          "duration": 276,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-bondade-sem-medida.mp3"
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
-          "title": "You Are Our Tower",
-          "duration": 177,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-you-are-our-tower.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -1320,19 +2045,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Em Mim Avivamento",
-          "duration": 173,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-em-mim-avivamento.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-pai-nosso.mp3",
+          "title": "Pai Nosso",
+          "duration": 113
         },
         {
-          "title": "Os Sete Dons",
-          "duration": 252,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/os-sete-dons.mp3"
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
         },
         {
-          "title": "Fôlego de Deus",
-          "duration": 259,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-folego-de-deus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -1340,19 +2070,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "He Aqui Tu Madre",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-he-aqui-tu-madre.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
         },
         {
-          "title": "Para me Libertar",
-          "duration": 260,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/para-me-libertar.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
-          "title": "Eu Quero o Céu",
-          "duration": 213,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/eu-quero-o-ceu-mkt.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/principe-da-paz.mp3",
+          "title": "Príncipe da Paz",
+          "duration": 329
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1360,19 +2105,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-012.mp3"
         },
         {
-          "title": "Toma Minha Vida Seja Tua",
-          "duration": 163,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-toma-minha-vida-e-seja-tua.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
         },
         {
-          "title": "Força do Alto",
-          "duration": 208,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-instrumental-004.mp3"
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
-          "title": "Glória a Deus nas Alturas",
-          "duration": 201,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-gloria-a-Deus-nas-alturas-v1.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-pois-ele-e-o-renovo.mp3",
+          "title": "Pois Ele é o Renovo",
+          "duration": 280
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -1380,24 +2130,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-012.mp3"
         },
         {
-          "title": "Glória a Deus nas Alturas",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-gloria-a-Deus-nas-alturas-v2.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 243,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/12-creio-em-ti.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
-          "title": "Refúgio Divino",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-instrumental-009.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Jesus Protetor",
-          "duration": 188,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-instrumental-010.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-gloria-a-Deus-nas-alturas-v1.mp3",
+          "title": "Glória a Deus nas Alturas (V1)",
+          "duration": 201
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Oremos ao Senhor",
@@ -1405,19 +2170,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/oracao-minuto-01.mp3"
         },
         {
-          "title": "Tem Misericórdia",
-          "duration": 199,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-tem-misericordia.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
         },
         {
-          "title": "Rainha da Paz",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/rainha-da-paz.mp3"
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 113,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-pai-nosso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/batiza-me-senhor.mp3",
+          "title": "Batiza-me Senhor",
+          "duration": 302
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -1425,19 +2195,44 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-01.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 215,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-asas-da-paz.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
         },
         {
-          "title": "Tua Restauração",
-          "duration": 199,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-tua-restauracao.mp3"
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
-          "title": "Plenitude Eterna",
-          "duration": 262,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/plenitude-eterna.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jesus-my-Lord.mp3",
+          "title": "Jesus My Lord",
+          "duration": 172
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -1445,19 +2240,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-02.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 224,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/sei-que-estas-perto-de-mim.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
         },
         {
-          "title": "Your Name Is Hope",
-          "duration": 207,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-your-name-is-hope.mp3"
-        },
-        {
-          "title": "Liberta-me do Mal",
-          "duration": 224,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/liberta-me-do-mal-rmk.mp3"
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Inscrições Catequese",
@@ -1465,19 +2255,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/inscricoes-catquese.mp3"
         },
         {
-          "title": "Maria Santíssima",
-          "duration": 225,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-maria-santissima.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santo-majestoso.mp3",
+          "title": "Santo Majestoso",
+          "duration": 267
         },
         {
-          "title": "Dom Celestial",
-          "duration": 185,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-instrumental-005.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 87,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-ave-maria.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Bênção do Padre João Vitor",
@@ -1503,14 +2308,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/15-Programa-Hora-da-Misericordia-15h-v2.mp3"
         },
         {
-          "title": "No Deserto Te Alimentei",
-          "duration": 362,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/0-no-deserto-te-alimentei.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Yeshua Yeshua",
-          "duration": 376,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-yeshua-yeshua.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/meu-eterno-bem.mp3",
+          "title": "Meu Eterno Bem",
+          "duration": 241
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -1518,9 +2338,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Me Leva Até Jesus",
-          "duration": 349,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-me-leva-ate-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-gloria-a-Deus-nas-alturas-v2.mp3",
+          "title": "Glória a Deus nas Alturas (V2)",
+          "duration": 194
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1528,9 +2363,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-014.mp3"
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-graca-inabalavel.mp3",
-          "title": "Graça Inabalável",
-          "duration": 359
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "MaryMaModas",
@@ -1538,9 +2378,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/MaryMaModas-002.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 333,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/pao-descido-do-ceu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-grandioso-es-tu.mp3",
+          "title": "Grandioso És Tu",
+          "duration": 349
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Nota Suave",
@@ -1548,9 +2403,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/andrea-nota-suave-013.mp3"
         },
         {
-          "title": "Divino Pai Eterno",
-          "duration": 373,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-divino-pai-eterno.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -1558,9 +2418,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-011.mp3"
         },
         {
-          "title": "Grandioso És Tu",
-          "duration": 349,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-grandioso-es-tu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Apoie a Rádio Luz e Louvor",
@@ -1586,19 +2451,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/16-Programa-Tarde-com-Jesus-16h.mp3"
         },
         {
-          "title": "Sustenta Tua Fé",
-          "duration": 292,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-sustenta-tua-fe.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 163,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-toma-minha-vida-e-seja-tua.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-bondade-sem-medida.mp3",
+          "title": "Bondade Sem Medida",
+          "duration": 276
         },
         {
-          "title": "Curta o canal",
-          "duration": 296,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/11-santa-dos-pobres.mp3"
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -1606,14 +2481,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-012.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 292,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-santo-anjo-do-senhor.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
         },
         {
-          "title": "Curta o canal",
-          "duration": 273,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-guarda-me-jesus.mp3"
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/rainha-da-paz.mp3",
+          "title": "Rainha da Paz",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
           "title": "Zezé & Toninho",
@@ -1621,14 +2506,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/agradece-zeze-toninho.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 293,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santa-fiel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
         },
         {
-          "title": "Espirito Santo Salvador",
-          "duration": 281,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-espirito-santo-salvador.mp3"
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-graca-inabalavel.mp3",
+          "title": "Graça Inabalável",
+          "duration": 359
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1636,14 +2541,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Deus Poderoso",
-          "duration": 287,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
         },
         {
-          "title": "Tens Piedade de Mim",
-          "duration": 272,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-tens-piedade-de-mim.mp3"
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Oremos ao Senhor",
@@ -1651,14 +2556,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/oracao-minuto-01.mp3"
         },
         {
-          "title": "Pois Ele é o Renovo",
-          "duration": 280,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-pois-ele-e-o-renovo.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
         },
         {
-          "title": "Nenhum Mal Prevalecerá",
-          "duration": 284,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/nenhum-mal-prevalecera.mp3"
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tu-es-a-salvacao.mp3",
+          "title": "Tu És a Salvação",
+          "duration": 265
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Bênção do Padre João Vitor",
@@ -1679,19 +2594,39 @@
       },
       "playlist": [
         {
-          "title": "Inscreva-se no canal",
-          "duration": 287,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 113,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-pai-nosso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-santo-santo-santo-v2.mp3",
+          "title": "Santo Santo Santo",
+          "duration": 122
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 300,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-fonte-da-agua-viva.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
         },
         {
           "title": "Entre Nós - Pedro Pascucci",
@@ -1699,14 +2634,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/02-entre-nos.mp3"
         },
         {
-          "title": "Espirito Santo Salvador",
-          "duration": 281,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-espirito-santo-salvador.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3",
+          "title": "Deus Poderoso",
+          "duration": 287
         },
         {
-          "title": "Força do Inacreditável",
-          "duration": 282,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-forca-do-inacreditavel.mp3"
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Apoie a Rádio Luz e Louvor",
@@ -1714,14 +2659,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-radio.mp3"
         },
         {
-          "title": "Bondade Sem Medida",
-          "duration": 276,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-bondade-sem-medida.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
         },
         {
-          "title": "Compartilhe",
-          "duration": 287,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-estou-aqui-jesus.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-ave-maria.mp3",
+          "title": "Ave Maria",
+          "duration": 105
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -1729,14 +2694,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Santa dos Pobres",
-          "duration": 296,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/11-santa-dos-pobres.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-entre-as-nuvens-surgir.mp3",
-          "title": "Entre as Nuvens, Ele Surgirá",
-          "duration": 307
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Comunidade Padre Pio",
@@ -1744,14 +2709,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-padre-pio.mp3"
         },
         {
-          "title": "Pois Ele é o Renovo",
-          "duration": 280,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-pois-ele-e-o-renovo.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-maria-santissima.mp3",
+          "title": "Maria Santíssima",
+          "duration": 225
         },
         {
-          "title": "Porta do Céu",
-          "duration": 302,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/porta-do-ceu.mp3"
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
           "title": "MaryMaModas",
@@ -1782,19 +2767,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/terco-bizantino.mp3"
         },
         {
-          "title": "Yeshua Yeshua",
-          "duration": 376,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-yeshua-yeshua.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Divino Pai Eterno",
-          "duration": 373,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-divino-pai-eterno.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-maria-santissima.mp3",
+          "title": "Maria Santíssima",
+          "duration": 225
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 349,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-me-leva-ate-jesus.mp3"
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/batiza-me-senhor.mp3",
+          "title": "Batiza-me Senhor",
+          "duration": 302
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1802,14 +2807,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-014.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 400,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/a-paz-de-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
         },
         {
-          "title": "Compartilhe",
-          "duration": 349,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-grandioso-es-tu.mp3"
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-pois-ele-e-o-renovo.mp3",
+          "title": "Pois Ele é o Renovo",
+          "duration": 280
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1817,14 +2842,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "No Deserto Te Alimentei",
-          "duration": 362,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/0-no-deserto-te-alimentei.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/rainha-da-paz.mp3",
+          "title": "Rainha da Paz",
+          "duration": 272
         },
         {
-          "title": "You Are Our Tower",
-          "duration": 177,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/1-you-are-our-tower.mp3"
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -1850,14 +2885,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/19-Programa-Luz-para-as-familias-19h-v2.mp3"
         },
         {
-          "title": "Jesus, Videira Santa",
-          "duration": 322,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/Jesus-videira-santa.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Santo Anjo do Senhor",
-          "duration": 292,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-santo-anjo-do-senhor.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/maria-doce-imaculada.mp3",
+          "title": "Maria Doce Imaculada",
+          "duration": 309
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -1865,9 +2915,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-012.mp3"
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 302,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/porta-do-ceu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -1875,14 +2930,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Maria Doce Imaculada",
-          "duration": 309,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/maria-doce-imaculada.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-gloria-a-Deus-nas-alturas-v1.mp3",
+          "title": "Glória a Deus nas Alturas (V1)",
+          "duration": 201
         },
         {
-          "title": "Pai Nosso",
-          "duration": 113,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-pai-nosso.mp3"
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1890,9 +2955,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-012.mp3"
         },
         {
-          "title": "Anjo Fiel",
-          "duration": 279,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-anjo-fiel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Catequese Perseverança",
@@ -1900,14 +2970,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/catequese-perseveranca.mp3"
         },
         {
-          "title": "Guardião Eterno",
-          "duration": 312,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/guardiao-eterno.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/meu-eterno-bem.mp3",
+          "title": "Meu Eterno Bem",
+          "duration": 241
         },
         {
-          "title": "Estou Aqui Jesus",
-          "duration": 287,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-estou-aqui-jesus.mp3"
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
           "title": "Bênção do Padre João Vitor",
@@ -1915,9 +2995,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Quero Te Encontrar",
-          "duration": 332,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/08-quero-te-encontrar.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -1925,14 +3010,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-013.mp3"
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-na-sombra-do-altissimo.mp3",
-          "title": "Na Sombra do Altíssimo",
-          "duration": 304
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 333,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/pao-descido-do-ceu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/ele-vai reinar.mp3",
+          "title": "Ele Vai Reinar",
+          "duration": 316
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
         },
         {
           "title": "Nota Suave",
@@ -1940,9 +3050,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/andrea-nota-suave-013.mp3"
         },
         {
-          "title": "Deus Poderoso",
-          "duration": 287,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/rainha-da-paz.mp3",
+          "title": "Rainha da Paz",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -1950,14 +3065,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 296,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/11-santa-dos-pobres.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 330,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/desperta-me.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Apoie a Rádio Luz e Louvor",
@@ -1965,24 +3090,39 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-radio.mp3"
         },
         {
-          "title": "Fonte da Água Viva",
-          "duration": 300,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-fonte-da-agua-viva.mp3"
-        },
-        {
           "title": "Comunidade Padre Pio",
           "duration": 183,
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-padre-pio.mp3"
         },
         {
-          "title": "Santa Fiel",
-          "duration": 293,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santa-fiel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-gloria-a-Deus-nas-alturas-v2.mp3",
+          "title": "Glória a Deus nas Alturas (V2)",
+          "duration": 194
         },
         {
-          "title": "De Ti Preciso",
-          "duration": 315,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-de-ti-preciso.mp3"
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
           "title": "Apostolado da Oração",
@@ -1990,9 +3130,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/missa-de-adoracao-apostolado.mp3"
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-entre-as-nuvens-surgir.mp3",
-          "title": "Entre as Nuvens, Ele Surgirá",
-          "duration": 307
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-pois-ele-e-o-renovo.mp3",
+          "title": "Pois Ele é o Renovo",
+          "duration": 280
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -2000,9 +3145,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Nenhum Mal Prevalecerá",
-          "duration": 284,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/nenhum-mal-prevalecera.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
           "title": "Apostolado da Oração",
@@ -2028,14 +3178,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/21-Programa-Noite-de-Adoracao-21h-v2.mp3"
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-na-sombra-do-altissimo.mp3",
-          "title": "Na Sombra do Altíssimo",
-          "duration": 304
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 287,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-estou-aqui-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/batiza-me-senhor.mp3",
+          "title": "Batiza-me Senhor",
+          "duration": 302
+        },
+        {
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -2043,14 +3208,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-short-02.mp3"
         },
         {
-          "title": "Porta do Céu",
-          "duration": 302,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/porta-do-ceu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
         },
         {
-          "title": "Fonte da Água Viva",
-          "duration": 300,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-fonte-da-agua-viva.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-he-aqui-tu-Madre.mp3",
+          "title": "He Aqui Tu Madre",
+          "duration": 194
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
           "title": "Cantinho Caseiro",
@@ -2058,14 +3233,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/apoio-cantinho-caseiro.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 293,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/santa-fiel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 296,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/11-santa-dos-pobres.mp3"
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
           "title": "MaryMaModas",
@@ -2073,14 +3258,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/MaryMaModas-002.mp3"
         },
         {
-          "title": "Maria Doce Imaculada",
-          "duration": 309,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/maria-doce-imaculada.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-grandioso-es-tu.mp3",
+          "title": "Grandioso És Tu",
+          "duration": 349
         },
         {
-          "title": "Anjo Fiel",
-          "duration": 279,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-anjo-fiel.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
+        },
+        {
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Bênção do Padre João Vitor",
@@ -2088,14 +3283,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Santo Santo Santo",
-          "duration": 122,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-santo-santo-santo-v2.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 292,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-santo-anjo-do-senhor.mp3"
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-anjo-fiel.mp3",
+          "title": "Anjo Fiel",
+          "duration": 279
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
         },
         {
           "title": "Mensagem de Esperança",
@@ -2103,9 +3308,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/msg-esperanca-012.mp3"
         },
         {
-          "title": "Deus Poderoso",
-          "duration": 287,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -2131,34 +3341,59 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/22-Programa-Silencio-e-Oracao-22h-v2.mp3"
         },
         {
-          "title": "Jesus Protetor",
-          "duration": 188,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-instrumental-010.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Eu Quero o Céu",
-          "duration": 213,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/eu-quero-o-ceu-mkt.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-divino-pai-eterno.mp3",
+          "title": "Divino Pai Eterno",
+          "duration": 373
         },
         {
-          "title": "Em Mim Avivamento",
-          "duration": 173,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/8-em-mim-avivamento.mp3"
+          "title": "Mensagem de Natal - Estefania",
+          "duration": 22,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/estefania-natal.mp3"
         },
         {
-          "title": "Tua Restauração",
-          "duration": 199,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-tua-restauracao.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
         },
         {
-          "title": "Inscreva-se no canal",
-          "duration": 208,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-instrumental-004.mp3"
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
         },
         {
-          "title": "Curta o canal",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/9-he-aqui-tu-madre.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/deus-poderoso.mp3",
+          "title": "Deus Poderoso",
+          "duration": 287
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -2166,34 +3401,34 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/bencao-do-padre.mp3"
         },
         {
-          "title": "Refúgio Divino",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-instrumental-009.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 214,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-come-to-me-spirit-of-life.mp3"
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
-          "title": "Sei que Estás Perto de Mim",
-          "duration": 224,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/sei-que-estas-perto-de-mim.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/batiza-me-senhor.mp3",
+          "title": "Batiza-me Senhor",
+          "duration": 302
         },
         {
-          "title": "Liberta-me do Mal",
-          "duration": 224,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/liberta-me-do-mal-rmk.mp3"
+          "title": "Mensagem de Natal - Diácono",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/diacono-natal.mp3"
         },
         {
-          "title": "Glória a Deus nas Alturas",
-          "duration": 194,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-gloria-a-Deus-nas-alturas-v2.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
         },
         {
-          "title": "Maria Santíssima",
-          "duration": 225,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-maria-santissima.mp3"
+          "title": "Mensagem de Natal - Neidinha",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/neidinha-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -2201,29 +3436,44 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-03.mp3"
         },
         {
-          "title": "Glória a Deus nas Alturas",
-          "duration": 201,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-gloria-a-Deus-nas-alturas-v1.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/vem-celebrar-o-natal.mp3",
+          "title": "Vem Celebrar o Natal",
+          "duration": 156
         },
         {
-          "title": "Apoie a Rádio",
-          "duration": 215,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-asas-da-paz.mp3"
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
-          "title": "Dom Celestial",
-          "duration": 185,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-instrumental-005.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/3-maria-santissima.mp3",
+          "title": "Maria Santíssima",
+          "duration": 225
         },
         {
-          "title": "Your Name Is Hope",
-          "duration": 207,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/4-your-name-is-hope.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
         },
         {
-          "title": "Tem Misericórdia",
-          "duration": 199,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/6-tem-misericordia.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-em-família.mp3",
+          "title": "Natal em Família",
+          "duration": 174
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Roque e Elaine",
+          "duration": 21,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/roque-elaine-natal.mp3"
         },
         {
           "title": "Rádio Luz e Louvor",
@@ -2249,14 +3499,29 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/23-Programa-Descanso-no-Senhor-23h.mp3"
         },
         {
-          "title": "Ele Vai Reinar",
-          "duration": 316,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/ele-vai-reinar.mp3"
+          "title": "Jingle Rádio Luz e Louvor 2026",
+          "duration": 162,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/jingle-2026.mp3"
         },
         {
-          "title": "Porta do Céu",
-          "duration": 302,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/porta-do-ceu.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-grandioso-es-tu.mp3",
+          "title": "Grandioso És Tu",
+          "duration": 349
+        },
+        {
+          "title": "Mensagem de Natal - Apostolado da Oração",
+          "duration": 33,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/apostolado-oracao-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/tudo-preparado-natal.mp3",
+          "title": "Tudo Preparado para o Natal",
+          "duration": 155
+        },
+        {
+          "title": "Mensagem de Natal - Cris",
+          "duration": 44,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/cris-natal.mp3"
         },
         {
           "title": "Entre Nós - Pedro Pascucci",
@@ -2264,9 +3529,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/02-entre-nos.mp3"
         },
         {
-          "title": "De Ti Preciso",
-          "duration": 315,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-de-ti-preciso.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/noite-sem-igual.mp3",
+          "title": "Noite sem Igual",
+          "duration": 277
+        },
+        {
+          "title": "Mensagem de Natal - Carlos Eduardo",
+          "duration": 63,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/carlos-eduardo-natal.mp3"
         },
         {
           "title": "MaryMaModas",
@@ -2274,14 +3544,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/MaryMaModas-002.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 349,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/10-me-leva-ate-jesus.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/5-bondade-sem-medida.mp3",
+          "title": "Bondade Sem Medida",
+          "duration": 276
         },
         {
-          "title": "Curta o canal",
-          "duration": 330,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/desperta-me.mp3"
+          "title": "Mensagem de Natal - MaryMaModas",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/marymamodas-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-alianca-promessa.mp3",
+          "title": "Natal, Aliança e Promessa",
+          "duration": 208
+        },
+        {
+          "title": "Mensagem de Natal - Gamito",
+          "duration": 18,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/gamito-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
@@ -2289,9 +3569,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/um-minuto-pra-voce-01.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 312,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/guardiao-eterno.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-de-amor.mp3",
+          "title": "Natal de Amor",
+          "duration": 214
+        },
+        {
+          "title": "Mensagem de Natal - Padre João",
+          "duration": 34,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/padre-joao-natal.mp3"
         },
         {
           "title": "Nota Suave",
@@ -2299,14 +3584,24 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/andrea-nota-suave-013.mp3"
         },
         {
-          "title": "Compartilhe",
-          "duration": 329,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/principe-da-paz.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/ele-vai reinar.mp3",
+          "title": "Ele Vai Reinar",
+          "duration": 316
         },
         {
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/2-na-sombra-do-altissimo.mp3",
-          "title": "Na Sombra do Altíssimo",
-          "duration": 304
+          "title": "Mensagem de Natal - Bernadete",
+          "duration": 20,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/bernadete-natal.mp3"
+        },
+        {
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/natal-luz-da-forca-salvadora.mp3",
+          "title": "Natal, Luz da Força Salvadora",
+          "duration": 259
+        },
+        {
+          "title": "Mensagem de Natal - Dinda Doces",
+          "duration": 25,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/dinda-doces-natal.mp3"
         },
         {
           "title": "Palavra que Ilumina",
@@ -2314,9 +3609,14 @@
           "audio": "https://songs.horizon4282.com.br/file/horizon4282/chamadas-radio/homilia-pe-joao-vitor-012.mp3"
         },
         {
-          "title": "Força do Inacreditável",
-          "duration": 282,
-          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/7-forca-do-inacreditavel.mp3"
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/best-holiday-night.mp3",
+          "title": "Best Holiday Night",
+          "duration": 272
+        },
+        {
+          "title": "Mensagem de Natal - Luciana Teixeira",
+          "duration": 49,
+          "audio": "https://songs.horizon4282.com.br/file/horizon4282/songs/luciana-teixeira-natal.mp3"
         },
         {
           "title": "Um minuto pra você",
